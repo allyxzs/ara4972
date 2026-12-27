@@ -1,0 +1,10 @@
+name: ara4972
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Toy Design Chronicler — toy design chronicler with timeline, milestones, notes and retrospective (ARA 4972, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4972:
+    main: src/main.cr
